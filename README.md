@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Jesus Rosario 👋
 
-<!--
-**thelegramer/thelegramer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**IT Infrastructure Manager & Systems Administrator** focused on building reliable, automated, and self-hosted solutions.
 
-Here are some ideas to get you started:
+I specialize in troubleshooting complex infrastructure issues, automating repetitive workflows, and integrating systems via APIs and Webhooks.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Core Stack & Skills
+- **Systems & Virtualization:** Linux (Ubuntu Server), Windows Server, Active Directory, Microsoft Entra ID, VMware (ESXi / vCenter), Proxmox.
+- **Automation & Scripting:** PowerShell, Bash, Python, Node.js, REST APIs, Webhooks (Telegram / Discord / ITSM integrations).
+- **Monitoring & ITSM:** Zabbix, GLPI, Tactical RMM, Docker, Nginx.
+
+### 🚀 Available For
+- Quick technical bounties & bug fixes.
+- Infrastructure & server troubleshooting (Linux / Windows).
+- Custom automation scripts & API/Webhook integrations.
+
+*Open to remote micro-consulting and results-based tasks (USDT / Crypto friendly).*
